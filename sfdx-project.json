@@ -5,7 +5,7 @@
       "default": true
     }
   ],
-  "name": "dev_org",
+  "name": "bikeCard",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "68.0"
